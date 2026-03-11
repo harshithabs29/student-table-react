@@ -28,7 +28,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/harshithabs29/students-table-react.git
+git clone gh repo clone harshithabs29/student-table-react
 
 Install dependencies:
 
