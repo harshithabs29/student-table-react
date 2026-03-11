@@ -24,11 +24,6 @@ Technologies Used
 - xlsx
 - file-saver
 
-Installation
-
-Clone the repository:
-
-git clone gh repo clone harshithabs29/student-table-react
 
 Install dependencies:
 
